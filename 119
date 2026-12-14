@@ -3,1330 +3,1330 @@
 //  当前接口：https://raw.githubusercontent.com/dql521/Tvbox18/1caa93cdcc89bb4a932bcd5886ca48692cb6d42c/index.json
 
 {
-    "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-    "sites": [
-        {
-            "key": "src_heiapi",
-            "name": "嘿嘿",
-            "api": "https://api.heiapi.cc/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_fhapi9",
-            "name": "番号资源",
-            "api": "http://fhapi9.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_155api",
-            "name": "155资源",
-            "api": "https://155api.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_apilj",
-            "name": "辣椒资源",
-            "api": "https://apilj.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_11bat",
-            "name": "辣椒备用",
-            "api": "http://api.11bat.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_apilsbzy1",
-            "name": "老色逼资源",
-            "api": "https://apilsbzy1.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_apiyutu",
-            "name": "玉兔资源",
-            "api": "https://apiyutu.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_slapibf",
-            "name": "森林资源",
-            "api": "https://slapibf.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_lbapi9",
-            "name": "乐播资源",
-            "api": "https://lbapi9.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_91md",
-            "name": "91麻豆",
-            "api": "https://91md.me/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_hsckzy888",
-            "name": "黄色仓库",
-            "api": "https://hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/json",
-            "type": 1
-        },
-        {
-            "key": "src_jkunzyapi",
-            "name": "鸡坤资源",
-            "api": "https://jkunzyapi.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_xingba222",
-            "name": "杏吧资源",
-            "api": "https://xingba222.com/api.php/provide/vod",
-            "type": 1
-        },
-        {
-            "key": "src_thzy1",
-            "name": "桃花资源",
-            "api": "https://thzy1.me/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_jipinvip",
-            "name": "极品资源",
-            "api": "https://jipinvip.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_fqzy",
-            "name": "番茄资源",
-            "api": "https://fqzy.me/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_xjzyapi",
-            "name": "性技资源",
-            "api": "https://api.xjzyapi.com/provide/vod",
-            "type": 1
-        },
-        {
-            "key": "src_xiaojizy",
-            "name": "小妓子资源",
-            "api": "https://api.xiaojizy.live/provide/vod",
-            "type": 1
-        },
-        {
-            "key": "src_apidanaizi",
-            "name": "大奶子资源",
-            "api": "https://apidanaizi.com/api.php/provide/vod",
-            "type": 1
-        },
-        {
-            "key": "src_chujia",
-            "name": "出家人资源",
-            "api": "http://chujia.cc/api.php/provide/vod/from/m3u8/",
-            "type": 1
-        },
-        {
-            "key": "src_madouse",
-            "name": "毛豆资源",
-            "api": "http://madouse.la/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_bt4",
-            "name": "BT资源",
-            "api": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/",
-            "type": 1
-        },
-        {
-            "key": "src_19q",
-            "name": "19Q资源",
-            "api": "https://19q.cc/api.php/provide/vod",
-            "type": 1
-        },
-        {
-            "key": "src_91av",
-            "name": "91AV",
-            "api": "https://91av.cyou/api.php/provide/vod",
-            "type": 1
-        },
-        {
-            "key": "src_jingpinx",
-            "name": "精品资源",
-            "api": "https://www.jingpinx.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_lovedan",
-            "name": "恋蛋资源",
-            "api": "https://lovedan.net/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_ddapi",
-            "name": "滴滴资源",
-            "api": "https://api.ddapi.cc/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_douapi",
-            "name": "豆资源",
-            "api": "https://api.douapi.cc/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_souavzyw",
-            "name": "搜AV资源",
-            "api": "https://api.souavzyw.net/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_souavzy",
-            "name": "搜AV备用",
-            "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
-            "type": 1
-        },
-        {
-            "key": "src_xxavs",
-            "name": "小湿妹资源",
-            "api": "https://xxavs.com/api.php/provide/vod/at/json",
-            "type": 1
-        },
-        {
-            "key": "src_naixxzy",
-            "name": "奶香资源",
-            "api": "https://Naixxzy.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_yutuzy3",
-            "name": "玉兔资源站",
-            "api": "https://yutuzy3.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_ckzy",
-            "name": "CK资源",
-            "api": "https://ckzy.me/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_shayuapi",
-            "name": "鲨鱼资源",
-            "api": "https://shayuapi.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_fhapi92",
-            "name": "番号XML",
-            "api": "http://fhapi9.com/api.php/provide/vod/at/xml",
-            "type": 0
-        },
-        {
-            "key": "src_beiyong",
-            "name": "森林备用",
-            "api": "https://beiyong.slapibf.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_ckbh1",
-            "name": "百货资源",
-            "api": "https://ckbh1.xyz/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "src_cdn",
-            "name": "大众资源",
-            "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
-            "type": 1
-        },
-        {
-            "key": "视频采集3",
-            "name": "采集视频3",
-            "type": 1,
-            "api": "https://ikunzyapi.com/api.php/provide/vod/",
-            "searchable": 1,
-            "filterable": 0,
-            "categories": [
-                "爽文短剧",
-                "灾难片",
-                "欧美剧",
-                "韩剧",
-                "日剧",
-                "动作片",
-                "喜剧片",
-                "爱情片",
-                "科幻片",
-                "恐怖片",
-                "剧情片",
-                "战争片"
-            ]
-        },
-        {
-            "key": "爱豆传媒",
-            "name": "🔞爱豆传媒",
-            "type": 1,
-            "api": "https://rourou.co/api.php/provide/vod/",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "ext": {
-                "主页url": "https://rourou.co/",
-                "直接播放": "1",
-                "嗅探词": "index.m3u8#.mp4#m3u8#.m3u8#/tos/#.flv#video/tos",
-                "数组": "class=\"myui-vodlist__box\">&&</div>",
-                "图片": "data-original=\"&&\"",
-                "标题": "title=\"&&\"",
-                "链接": "href=\"&&\"",
-                "分类url": "https://rourou.co/index.php/vod/type/id/{cateId}/page/{carePg}.html",
-                "分类": "麻豆视频$1#中文字幕$2#日本无码$3#日本有码$4#童颜巨乳$5#校园萝莉$6#女优明星$7#角色扮演$8#制服诱惑$9#强奸乱伦$31#AI换脸$32#黑料泄密$33#主播直播$34#国产精品$35#探花视频$36#女同性恋$37#SM调教$38#人妻熟女$40"
-            }
-        },
-        {
-            "key": "奥斯卡",
-            "name": "奥斯卡 | 采集",
-            "type": 1,
-            "api": "https://aosikazy.com/api.php/provide/vod/",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1
-        },
-        {
-            "key": "lf_js_lf_live",
-            "name": "💋娱乐｜直播",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/lib/lf_live_min.js",
-            "searchable": 1,
-            "changeable": 0,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/live/live.txt"
-        },
-        {
-            "key": "直播转点播1",
-            "name": "💃┃佳丽┃直播",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/live2vod.js",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/tv/live.txt"
-        },
-        {
-            "key": "sebolive",
-            "name": "🔞色播直播",
-            "type": 3,
-            "searchable": 0,
-            "changeable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/sebo.py",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/sebo/"
-        },
-        {
-            "key": "Phb.py",
-            "name": "Phb.py",
-            "type": 3,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/Phb.py",
-            "order_num": 5,
-            "ext": ""
-        },
-        {
-            "key": "Xvideos.py",
-            "name": "Xvideos.py",
-            "type": 3,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/Xvideos.py",
-            "order_num": 5,
-            "ext": ""
-        },
-        {
-            "key": "黑料",
-            "name": "黑料",
-            "type": 3,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/heiliao.py",
-            "order_num": 5,
-            "ext": ""
-        },
-        {
-            "key": "香蕉",
-            "name": "香蕉.py",
-            "type": 3,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/xiangjiao.py",
-            "order_num": 5,
-            "ext": ""
-        },
-        {
-            "key": "py_porn",
-            "name": "肉视频[py]",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/rousp.py",
-            "ext": ""
-        },
-        {
-            "key": "py_huangguo",
-            "name": "黄果短剧[py]",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/huangguo.py",
-            "ext": ""
-        },
-        {
-            "key": "py_huangdou",
-            "name": "黄豆短剧[py]",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/huangdou.py",
-            "ext": ""
-        },
-        {
-            "key": "py_rolizxwnoble",
-            "name": "乱伦仓库[py]",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/rolizxwnoble.py",
-            "ext": ""
-        },
-        {
-            "key": "py_shaofu36",
-            "name": "少妇喝了[py]",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/shaofu36.py",
-            "ext": ""
-        },
-        {
-            "key": "py_xx01",
-            "name": "猎奇影视[py]",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xx01.py",
-            "ext": ""
-        },
-        {
-            "key": "py_Youavhub",
-            "name": "Youavhub[py]",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/youav.py",
-            "ext": ""
-        },
-        {
-            "key": "py_owoav",
-            "name": "owoav[py]",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/owoav.py",
-            "ext": ""
-        },
-        {
-            "key": "py_91porn",
-            "name": "91porn[py]",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/91porn.py",
-            "ext": ""
-        },
-        {
-            "key": "py_51吃瓜",
-            "name": "51吃瓜[py]",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xigua51.py",
-            "ext": ""
-        },
-        {
-            "key": "xp天堂",
-            "name": "XP天堂[js]",
-            "type": 3,
-            "filterable": 0,
-            "changeable": 0,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xptiantang.js"
-        },
-        {
-            "key": "女优色库",
-            "name": "女优色库[py]",
-            "type": 3,
-            "filterable": 0,
-            "changeable": 0,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/seku.py"
-        },
-        {
-            "key": "py_javdb",
-            "name": "javdb[py]",
-            "type": 3,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/javdb.py",
-            "order_num": 5,
-            "ext": ""
-        },
-        {
-            "key": "文件夹",
-            "name": "✨Aries|文件夹✨",
-            "type": 3,
-            "playerType": 2,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/folder.json"
-        },
-        {
-            "key": "一区",
-            "name": "✨Aries|一区✨",
-            "type": 3,
-            "playerType": 2,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zone1.json"
-        },
-        {
-            "key": "18",
-            "name": "㊙️18j",
-            "type": 3,
-            "searchable": 1,
-            "style": {
-                "ratio": 1.43
-            },
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/18j.json"
-        },
-        {
-            "key": "Aress",
-            "name": "㊙️Aress",
-            "type": 3,
-            "searchable": 1,
-            "style": {
-                "ratio": 1.43
-            },
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/Aress.json"
-        },
-        {
-            "key": "jav",
-            "name": "㊙️jav",
-            "type": 3,
-            "searchable": 1,
-            "style": {
-                "ratio": 1.43
-            },
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/jav.json"
-        },
-        {
-            "key": "py_ggjav",
-            "name": "🔞GGJAV[py]",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/ggjav.py",
-            "ext": "",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            }
-        },
-        {
-            "key": "csp_XYQHiker_bad",
-            "name": "🔞Bad.news(XYQHiker)",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/bad.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.8
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_bad搜索1",
-            "name": "🔞Bad.news搜索AV(XYQHiker)",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/bad_search1.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.8
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_52av论坛",
-            "name": "🔞52av论坛(XYQHiker)",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/52av2.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.8
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_xnxx",
-            "name": "🔞XNXX(XYQHiker)",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xnxx.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_njavtv.com",
-            "name": "🔞Njavtv(XYQHiker)",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/njavtv.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "soft"
-        },
-        {
-            "key": "csp_XYQHiker_missav.app",
-            "name": "🔞MissAV.app",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/missav.app.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_jable",
-            "name": "🔞Jable④",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/jable.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "soft"
-        },
-        {
-            "key": "csp_XYQHiker_av6k",
-            "name": "🔞JAV6K",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/av6k.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_18av",
-            "name": "🔞18AV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/18av.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_airav",
-            "name": "🔞AirAV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/airav.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_hohoj",
-            "name": "🔞HOHOJ",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/hohoj.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_kanav",
-            "name": "🔞KANAV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/kanav.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_owoAV",
-            "name": "🔞OWOAV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/owoav.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_porn87",
-            "name": "🔞porn87",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/porn87.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_pornhub",
-            "name": "🔞pornhub",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/pornhub.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_xHamster",
-            "name": "🔞xHamster",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xHamster.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_xvideos",
-            "name": "🔞Xvideos",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xvideos.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_18jav",
-            "name": "🔞18JAV",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 0,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/18jav.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_日日撸",
-            "name": "🔞日日撸",
-            "type": 3,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/ririlu.json",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good",
-            "playerType": 2
-        },
-        {
-            "key": "csp_XYQHiker_亚色影库",
-            "name": "🔞亚色影库",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/yasetube.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.8
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_朱古力",
-            "name": "🔞朱古力",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/zhuguli.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "csp_XYQHiker_黄色仓库123",
-            "name": "🔞黄色仓库123✈️🔗",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/hsck123.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "soft"
-        },
-        {
-            "key": "csp_XYQHiker_紫色成人",
-            "name": "🔞紫色成人",
-            "type": 3,
-            "api": "csp_XYQHiker",
-            "searchable": 1,
-            "quickSearch": 0,
-            "filterable": 0,
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/zise.json",
-            "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
-            "style": {
-                "type": "rect",
-                "ratio": 1.6
-            },
-            "_g": "good"
-        },
-        {
-            "key": "zs_17c_tw",
-            "name": "🔞一起草 (17c.tw) 【备】",
-            "type": 3,
-            "playerType": 2,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_17c_tw.json"
-        },
-        {
-            "key": "zs_guazishqu_com",
-            "name": "🔞瓜子社区 (guazishqu.com) 【备】",
-            "type": 3,
-            "playerType": 2,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_guazishqu_com.json"
-        },
-        {
-            "key": "zs_sifangktv_one",
-            "name": "🔞私房AV (sifangktv.one) 【主】",
-            "type": 3,
-            "playerType": 2,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_sifangktv_one.json"
-        },
-        {
-            "key": "zs_yeshex_life",
-            "name": "🔞夜社视频 (yeshex.life) 【主】",
-            "type": 3,
-            "playerType": 2,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
-            "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_yeshex_life.json"
-        }
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+ "sites": [
+  {
+   "key": "src_heiapi",
+   "name": "嘿嘿",
+   "api": "https://api.heiapi.cc/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_fhapi9",
+   "name": "番号资源",
+   "api": "http://fhapi9.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_155api",
+   "name": "155资源",
+   "api": "https://155api.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_apilj",
+   "name": "辣椒资源",
+   "api": "https://apilj.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_11bat",
+   "name": "辣椒备用",
+   "api": "http://api.11bat.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_apilsbzy1",
+   "name": "老色逼资源",
+   "api": "https://apilsbzy1.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_apiyutu",
+   "name": "玉兔资源",
+   "api": "https://apiyutu.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_slapibf",
+   "name": "森林资源",
+   "api": "https://slapibf.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_lbapi9",
+   "name": "乐播资源",
+   "api": "https://lbapi9.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_91md",
+   "name": "91麻豆",
+   "api": "https://91md.me/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_hsckzy888",
+   "name": "黄色仓库",
+   "api": "https://hsckzy888.com/api.php/provide/vod/from/hsckm3u8/at/json",
+   "type": 1
+  },
+  {
+   "key": "src_jkunzyapi",
+   "name": "鸡坤资源",
+   "api": "https://jkunzyapi.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_xingba222",
+   "name": "杏吧资源",
+   "api": "https://xingba222.com/api.php/provide/vod",
+   "type": 1
+  },
+  {
+   "key": "src_thzy1",
+   "name": "桃花资源",
+   "api": "https://thzy1.me/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_jipinvip",
+   "name": "极品资源",
+   "api": "https://jipinvip.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_fqzy",
+   "name": "番茄资源",
+   "api": "https://fqzy.me/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_xjzyapi",
+   "name": "性技资源",
+   "api": "https://api.xjzyapi.com/provide/vod",
+   "type": 1
+  },
+  {
+   "key": "src_xiaojizy",
+   "name": "小妓子资源",
+   "api": "https://api.xiaojizy.live/provide/vod",
+   "type": 1
+  },
+  {
+   "key": "src_apidanaizi",
+   "name": "大奶子资源",
+   "api": "https://apidanaizi.com/api.php/provide/vod",
+   "type": 1
+  },
+  {
+   "key": "src_chujia",
+   "name": "出家人资源",
+   "api": "http://chujia.cc/api.php/provide/vod/from/m3u8/",
+   "type": 1
+  },
+  {
+   "key": "src_madouse",
+   "name": "毛豆资源",
+   "api": "http://madouse.la/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_bt4",
+   "name": "BT资源",
+   "api": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/",
+   "type": 1
+  },
+  {
+   "key": "src_19q",
+   "name": "19Q资源",
+   "api": "https://19q.cc/api.php/provide/vod",
+   "type": 1
+  },
+  {
+   "key": "src_91av",
+   "name": "91AV",
+   "api": "https://91av.cyou/api.php/provide/vod",
+   "type": 1
+  },
+  {
+   "key": "src_jingpinx",
+   "name": "精品资源",
+   "api": "https://www.jingpinx.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_lovedan",
+   "name": "恋蛋资源",
+   "api": "https://lovedan.net/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_ddapi",
+   "name": "滴滴资源",
+   "api": "https://api.ddapi.cc/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_douapi",
+   "name": "豆资源",
+   "api": "https://api.douapi.cc/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_souavzyw",
+   "name": "搜AV资源",
+   "api": "https://api.souavzyw.net/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_souavzy",
+   "name": "搜AV备用",
+   "api": "https://api.souavzy.vip/api.php/provide/vod/at/json",
+   "type": 1
+  },
+  {
+   "key": "src_xxavs",
+   "name": "小湿妹资源",
+   "api": "https://xxavs.com/api.php/provide/vod/at/json",
+   "type": 1
+  },
+  {
+   "key": "src_naixxzy",
+   "name": "奶香资源",
+   "api": "https://Naixxzy.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_yutuzy3",
+   "name": "玉兔资源站",
+   "api": "https://yutuzy3.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_ckzy",
+   "name": "CK资源",
+   "api": "https://ckzy.me/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_shayuapi",
+   "name": "鲨鱼资源",
+   "api": "https://shayuapi.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_fhapi92",
+   "name": "番号XML",
+   "api": "http://fhapi9.com/api.php/provide/vod/at/xml",
+   "type": 0
+  },
+  {
+   "key": "src_beiyong",
+   "name": "森林备用",
+   "api": "https://beiyong.slapibf.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_ckbh1",
+   "name": "百货资源",
+   "api": "https://ckbh1.xyz/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "src_cdn",
+   "name": "大众资源",
+   "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
+   "type": 1
+  },
+  {
+   "key": "视频采集3",
+   "name": "采集视频3",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "filterable": 0,
+   "categories": [
+    "爽文短剧",
+    "灾难片",
+    "欧美剧",
+    "韩剧",
+    "日剧",
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片"
+   ]
+  },
+  {
+   "key": "爱豆传媒",
+   "name": "🔞爱豆传媒",
+   "type": 1,
+   "api": "https://rourou.co/api.php/provide/vod/",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "ext": {
+    "主页url": "https://rourou.co/",
+    "直接播放": "1",
+    "嗅探词": "index.m3u8#.mp4#m3u8#.m3u8#/tos/#.flv#video/tos",
+    "数组": "class=\"myui-vodlist__box\">&&</div>",
+    "图片": "data-original=\"&&\"",
+    "标题": "title=\"&&\"",
+    "链接": "href=\"&&\"",
+    "分类url": "https://rourou.co/index.php/vod/type/id/{cateId}/page/{carePg}.html",
+    "分类": "麻豆视频$1#中文字幕$2#日本无码$3#日本有码$4#童颜巨乳$5#校园萝莉$6#女优明星$7#角色扮演$8#制服诱惑$9#强奸乱伦$31#AI换脸$32#黑料泄密$33#主播直播$34#国产精品$35#探花视频$36#女同性恋$37#SM调教$38#人妻熟女$40"
+   }
+  },
+  {
+   "key": "奥斯卡",
+   "name": "奥斯卡 | 采集",
+   "type": 1,
+   "api": "https://aosikazy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "lf_js_lf_live",
+   "name": "💋娱乐｜直播",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/lib/lf_live_min.js",
+   "searchable": 1,
+   "changeable": 0,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/live/live.txt"
+  },
+  {
+   "key": "直播转点播1",
+   "name": "💃┃佳丽┃直播",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/live2vod.js",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/tv/live.txt"
+  },
+  {
+   "key": "sebolive",
+   "name": "🔞色播直播",
+   "type": 3,
+   "searchable": 0,
+   "changeable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/sebo.py",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/sebo/"
+  },
+  {
+   "key": "Phb.py",
+   "name": "Phb.py",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/Phb.py",
+   "order_num": 5,
+   "ext": ""
+  },
+  {
+   "key": "Xvideos.py",
+   "name": "Xvideos.py",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/Xvideos.py",
+   "order_num": 5,
+   "ext": ""
+  },
+  {
+   "key": "黑料",
+   "name": "黑料",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/heiliao.py",
+   "order_num": 5,
+   "ext": ""
+  },
+  {
+   "key": "香蕉",
+   "name": "香蕉.py",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/plugin/adult/xiangjiao.py",
+   "order_num": 5,
+   "ext": ""
+  },
+  {
+   "key": "py_porn",
+   "name": "肉视频[py]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/rousp.py",
+   "ext": ""
+  },
+  {
+   "key": "py_huangguo",
+   "name": "黄果短剧[py]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/huangguo.py",
+   "ext": ""
+  },
+  {
+   "key": "py_huangdou",
+   "name": "黄豆短剧[py]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/huangdou.py",
+   "ext": ""
+  },
+  {
+   "key": "py_rolizxwnoble",
+   "name": "乱伦仓库[py]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/rolizxwnoble.py",
+   "ext": ""
+  },
+  {
+   "key": "py_shaofu36",
+   "name": "少妇喝了[py]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/shaofu36.py",
+   "ext": ""
+  },
+  {
+   "key": "py_xx01",
+   "name": "猎奇影视[py]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xx01.py",
+   "ext": ""
+  },
+  {
+   "key": "py_Youavhub",
+   "name": "Youavhub[py]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/youav.py",
+   "ext": ""
+  },
+  {
+   "key": "py_owoav",
+   "name": "owoav[py]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/owoav.py",
+   "ext": ""
+  },
+  {
+   "key": "py_91porn",
+   "name": "91porn[py]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/91porn.py",
+   "ext": ""
+  },
+  {
+   "key": "py_51吃瓜",
+   "name": "51吃瓜[py]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xigua51.py",
+   "ext": ""
+  },
+  {
+   "key": "xp天堂",
+   "name": "XP天堂[js]",
+   "type": 3,
+   "filterable": 0,
+   "changeable": 0,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/xptiantang.js"
+  },
+  {
+   "key": "女优色库",
+   "name": "女优色库[py]",
+   "type": 3,
+   "filterable": 0,
+   "changeable": 0,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/seku.py"
+  },
+  {
+   "key": "py_javdb",
+   "name": "javdb[py]",
+   "type": 3,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/javdb.py",
+   "order_num": 5,
+   "ext": ""
+  },
+  {
+   "key": "文件夹",
+   "name": "✨Aries|文件夹✨",
+   "type": 3,
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/folder.json"
+  },
+  {
+   "key": "一区",
+   "name": "✨Aries|一区✨",
+   "type": 3,
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zone1.json"
+  },
+  {
+   "key": "18",
+   "name": "㊙️18j",
+   "type": 3,
+   "searchable": 1,
+   "style": {
+    "ratio": 1.43
+   },
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/18j.json"
+  },
+  {
+   "key": "Aress",
+   "name": "㊙️Aress",
+   "type": 3,
+   "searchable": 1,
+   "style": {
+    "ratio": 1.43
+   },
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/Aress.json"
+  },
+  {
+   "key": "jav",
+   "name": "㊙️jav",
+   "type": 3,
+   "searchable": 1,
+   "style": {
+    "ratio": 1.43
+   },
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/jav.json"
+  },
+  {
+   "key": "py_ggjav",
+   "name": "🔞GGJAV[py]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/js/ss/ggjav.py",
+   "ext": "",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   }
+  },
+  {
+   "key": "csp_XYQHiker_bad",
+   "name": "🔞Bad.news(XYQHiker)",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/bad.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.8
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_bad搜索1",
+   "name": "🔞Bad.news搜索AV(XYQHiker)",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/bad_search1.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.8
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_52av论坛",
+   "name": "🔞52av论坛(XYQHiker)",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/52av2.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.8
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_xnxx",
+   "name": "🔞XNXX(XYQHiker)",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xnxx.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_njavtv.com",
+   "name": "🔞Njavtv(XYQHiker)",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/njavtv.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "soft"
+  },
+  {
+   "key": "csp_XYQHiker_missav.app",
+   "name": "🔞MissAV.app",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/missav.app.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_jable",
+   "name": "🔞Jable④",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/jable.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "soft"
+  },
+  {
+   "key": "csp_XYQHiker_av6k",
+   "name": "🔞JAV6K",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/av6k.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_18av",
+   "name": "🔞18AV",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/18av.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_airav",
+   "name": "🔞AirAV",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/airav.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_hohoj",
+   "name": "🔞HOHOJ",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/hohoj.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_kanav",
+   "name": "🔞KANAV",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/kanav.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_owoAV",
+   "name": "🔞OWOAV",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/owoav.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_porn87",
+   "name": "🔞porn87",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/porn87.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_pornhub",
+   "name": "🔞pornhub",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/pornhub.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_xHamster",
+   "name": "🔞xHamster",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xHamster.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_xvideos",
+   "name": "🔞Xvideos",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/xvideos.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_18jav",
+   "name": "🔞18JAV",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 0,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/18jav.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_日日撸",
+   "name": "🔞日日撸",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/ririlu.json",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good",
+   "playerType": 2
+  },
+  {
+   "key": "csp_XYQHiker_亚色影库",
+   "name": "🔞亚色影库",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/yasetube.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.8
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_朱古力",
+   "name": "🔞朱古力",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/zhuguli.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "csp_XYQHiker_黄色仓库123",
+   "name": "🔞黄色仓库123✈️🔗",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/hsck123.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "soft"
+  },
+  {
+   "key": "csp_XYQHiker_紫色成人",
+   "name": "🔞紫色成人",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "searchable": 1,
+   "quickSearch": 0,
+   "filterable": 0,
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/XYQHike/zise.json",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/jar/xyqxbpq.jar",
+   "style": {
+    "type": "rect",
+    "ratio": 1.6
+   },
+   "_g": "good"
+  },
+  {
+   "key": "zs_17c_tw",
+   "name": "🔞一起草 (17c.tw) 【备】",
+   "type": 3,
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_17c_tw.json"
+  },
+  {
+   "key": "zs_guazishqu_com",
+   "name": "🔞瓜子社区 (guazishqu.com) 【备】",
+   "type": 3,
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_guazishqu_com.json"
+  },
+  {
+   "key": "zs_sifangktv_one",
+   "name": "🔞私房AV (sifangktv.one) 【主】",
+   "type": 3,
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_sifangktv_one.json"
+  },
+  {
+   "key": "zs_yeshex_life",
+   "name": "🔞夜社视频 (yeshex.life) 【主】",
+   "type": 3,
+   "playerType": 2,
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/py/xbpq.py",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/rules/zsite_yeshex_life.json"
+  }
+ ],
+ "lives": [
+  {
+   "name": "台湾品牌成人台",
+   "type": 0,
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/live.m3u",
+   "playerType": 1
+  },
+  {
+   "name": "台湾品牌台(P2P)",
+   "type": 0,
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/live-p2p.m3u",
+   "playerType": 1
+  }
+ ],
+ "parses": [
+  {
+   "name": "Json并发",
+   "type": 2,
+   "url": "Parallel"
+  },
+  {
+   "name": "Json轮询",
+   "type": 2,
+   "url": "Sequence"
+  },
+  {
+   "name": "虾米",
+   "url": "https://jx.xmflv.com/?url="
+  },
+  {
+   "name": "M1907",
+   "url": "https://z1.m1907.cn/?jx="
+  },
+  {
+   "name": "夜幕",
+   "url": "https://www.yemu.xyz/?url="
+  },
+  {
+   "name": "M3U8.TV",
+   "url": "https://jx.m3u8.tv/jiexi/?url="
+  },
+  {
+   "name": "超嗅探",
+   "type": 3,
+   "url": "Web"
+  },
+  {
+   "name": "Json聚合",
+   "type": 3,
+   "url": "Demo"
+  },
+  {
+   "name": "4K解析",
+   "type": 1,
+   "url": "http://112.74.124.75:8899/jiexi/api.php?url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "sohu",
+     "搜狐",
+     "letv",
+     "乐视",
+     "mgtv",
+     "芒果",
+     "tnmb",
+     "seven",
+     "bilibili",
+     "1905"
     ],
-    "lives": [
-        {
-            "name": "台湾品牌成人台",
-            "type": 0,
-            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/live.m3u",
-            "playerType": 1
-        },
-        {
-            "name": "台湾品牌台(P2P)",
-            "type": 0,
-            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/dql521/Tvbox18/main/live-p2p.m3u",
-            "playerType": 1
-        }
+    "header": {
+     "User-Agent": "okhttp/4.9.1"
+    }
+   }
+  },
+  {
+   "name": "1080解析1",
+   "type": 1,
+   "url": "https://jxjson.icu/neibu.php?url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "sohu",
+     "搜狐",
+     "letv",
+     "乐视",
+     "mgtv",
+     "芒果",
+     "tnmb",
+     "seven",
+     "bilibili",
+     "1905"
     ],
-    "parses": [
-        {
-            "name": "Json并发",
-            "type": 2,
-            "url": "Parallel"
-        },
-        {
-            "name": "Json轮询",
-            "type": 2,
-            "url": "Sequence"
-        },
-        {
-            "name": "虾米",
-            "url": "https://jx.xmflv.com/?url="
-        },
-        {
-            "name": "M1907",
-            "url": "https://z1.m1907.cn/?jx="
-        },
-        {
-            "name": "夜幕",
-            "url": "https://www.yemu.xyz/?url="
-        },
-        {
-            "name": "M3U8.TV",
-            "url": "https://jx.m3u8.tv/jiexi/?url="
-        },
-        {
-            "name": "超嗅探",
-            "type": 3,
-            "url": "Web"
-        },
-        {
-            "name": "Json聚合",
-            "type": 3,
-            "url": "Demo"
-        },
-        {
-            "name": "4K解析",
-            "type": 1,
-            "url": "http://112.74.124.75:8899/jiexi/api.php?url=",
-            "ext": {
-                "flag": [
-                    "qq",
-                    "腾讯",
-                    "qiyi",
-                    "爱奇艺",
-                    "奇艺",
-                    "youku",
-                    "优酷",
-                    "sohu",
-                    "搜狐",
-                    "letv",
-                    "乐视",
-                    "mgtv",
-                    "芒果",
-                    "tnmb",
-                    "seven",
-                    "bilibili",
-                    "1905"
-                ],
-                "header": {
-                    "User-Agent": "okhttp/4.9.1"
-                }
-            }
-        },
-        {
-            "name": "1080解析1",
-            "type": 1,
-            "url": "https://jxjson.icu/neibu.php?url=",
-            "ext": {
-                "flag": [
-                    "qq",
-                    "腾讯",
-                    "qiyi",
-                    "爱奇艺",
-                    "奇艺",
-                    "youku",
-                    "优酷",
-                    "sohu",
-                    "搜狐",
-                    "letv",
-                    "乐视",
-                    "mgtv",
-                    "芒果",
-                    "tnmb",
-                    "seven",
-                    "bilibili",
-                    "1905"
-                ],
-                "header": {
-                    "User-Agent": "okhttp/4.9.1"
-                }
-            }
-        },
-        {
-            "name": "1080解析",
-            "type": 1,
-            "url": "https://jf.lemiaoyun.cn/api/?key=86950663b3198d25885fdf61501a3366&url=",
-            "ext": {
-                "flag": [
-                    "qq",
-                    "腾讯",
-                    "qiyi",
-                    "爱奇艺",
-                    "奇艺",
-                    "youku",
-                    "优酷",
-                    "sohu",
-                    "搜狐",
-                    "letv",
-                    "乐视",
-                    "mgtv",
-                    "芒果",
-                    "tnmb",
-                    "seven",
-                    "bilibili",
-                    "1905"
-                ],
-                "header": {
-                    "User-Agent": "okhttp/4.9.1"
-                }
-            }
-        },
-        {
-            "name": "牛牛",
-            "type": 1,
-            "url": "https://jiexi.niuniuzy.org/m3u8/?url="
-        },
-        {
-            "name": "解析2",
-            "type": 1,
-            "url": "http://119.91.123.253:2345/Api/yun.php?url="
-        },
-        {
-            "name": "赛文",
-            "type": 1,
-            "url": "http://xiutan.shiyifacai.com/json/qingfeng.php?url=",
-            "ext": {
-                "flag": [
-                    "seven"
-                ],
-                "header": {
-                    "User-Agent": "Lavf/58.12.100"
-                }
-            }
-        },
-        {
-            "name": "西瓜1",
-            "type": 0,
-            "url": "https://t1.qlplayer.cyou/player/analysis.php?v="
-        },
-        {
-            "name": "西瓜2",
-            "type": 0,
-            "url": "https://t1.qlplayer.cyou/player/?url="
-        },
-        {
-            "name": "初恋1",
-            "type": 0,
-            "url": "https://ys.zf520.cn/addons/dp/player/index.php?key=0&url="
-        },
-        {
-            "name": "初恋2",
-            "type": 0,
-            "url": "https://ys.zf520.cn/addons/dp/player/dp.php?key=0&from=&id=&api=&url="
-        },
-        {
-            "name": "嗅探1",
-            "type": 0,
-            "url": "https://jx.jsonplayer.com/player/?url="
-        },
-        {
-            "name": "嗅探2",
-            "type": 0,
-            "url": "https://jx.777jiexi.com/player/?url="
-        },
-        {
-            "name": "观音解析",
-            "type": 1,
-            "url": "http://61.147.93.21:8090/index.php?url=",
-            "ext": {
-                "flag": [
-                    "qq",
-                    "腾讯",
-                    "企鹅",
-                    "IQiYi",
-                    "qiyi",
-                    "爱奇艺",
-                    "奇艺",
-                    "youku",
-                    "YouKu",
-                    "优酷",
-                    "sohu",
-                    "SoHu",
-                    "搜狐",
-                    "letv",
-                    "LeShi",
-                    "乐视",
-                    "imgo",
-                    "mgtv",
-                    "MangGuo",
-                    "芒果",
-                    "SLYS4k",
-                    "BYGA",
-                    "luanzi",
-                    "AliS",
-                    "dxzy",
-                    "bilibili",
-                    "QEYSS",
-                    "xigua",
-                    "西瓜视频",
-                    "腾讯视频",
-                    "奇艺视频",
-                    "优酷视频",
-                    "芒果视频",
-                    "乐视视频"
-                ]
-            }
-        },
-        {
-            "name": "茶杯解析",
-            "type": 1,
-            "url": "http://110.42.2.247:880/analysis/json/?uid=2449&my=acfgikquvzFGJRW459&url=",
-            "ext": {
-                "flag": [
-                    "qq",
-                    "腾讯",
-                    "企鹅",
-                    "IQiYi",
-                    "qiyi",
-                    "爱奇艺",
-                    "奇艺",
-                    "youku",
-                    "YouKu",
-                    "优酷",
-                    "sohu",
-                    "SoHu",
-                    "搜狐",
-                    "letv",
-                    "LeShi",
-                    "乐视",
-                    "imgo",
-                    "mgtv",
-                    "MangGuo",
-                    "芒果",
-                    "SLYS4k",
-                    "BYGA",
-                    "luanzi",
-                    "AliS",
-                    "dxzy",
-                    "bilibili",
-                    "QEYSS",
-                    "xigua",
-                    "西瓜视频",
-                    "腾讯视频",
-                    "奇艺视频",
-                    "优酷视频",
-                    "芒果视频",
-                    "乐视视频"
-                ]
-            }
-        },
-        {
-            "name": "盖碗解析",
-            "type": 1,
-            "url": "http://119.91.123.253:1234/Api/cs.php?url=2449&my=acfgikquvzFGJRW459&url=",
-            "ext": {
-                "flag": [
-                    "qiyi",
-                    "爱奇艺",
-                    "奇艺",
-                    "youku",
-                    "优酷",
-                    "mgtv",
-                    "芒果",
-                    "letv",
-                    "乐视",
-                    "pptv",
-                    "PPTV",
-                    "sohu",
-                    "xigua",
-                    "bilibili",
-                    "哔哩哔哩",
-                    "哔哩"
-                ],
-                "header": {
-                    "User-Agent": "okhttp/4.1.0"
-                }
-            }
-        },
-        {
-            "name": "白茶嗅探",
-            "url": "https://jx.bozrc.com:4433/player/?url=",
-            "showType": 1
-        },
-        {
-            "name": "青柑嗅探",
-            "type": 0,
-            "url": "http://www.miaoys.cc/vip/?url="
-        },
-        {
-            "name": "岩茶嗅探",
-            "type": 0,
-            "url": "https://jx.ppjbk.cn/?url=",
-            "ext": {
-                "header": {
-                    "User-Agent": "Mozilla/5.0"
-                }
-            }
-        },
-        {
-            "name": "红茶嗅探",
-            "type": 0,
-            "url": "https://jx.4kdv.com/?url=",
-            "ext": {
-                "header": {
-                    "User-Agent": "okhttp/4.1.0"
-                },
-                "flag": [
-                    "qq",
-                    "腾讯",
-                    "qiyi",
-                    "爱奇艺",
-                    "奇艺",
-                    "youku",
-                    "优酷",
-                    "mgtv",
-                    "芒果",
-                    "letv",
-                    "leshi",
-                    "LS",
-                    "乐视",
-                    "pptv",
-                    "PPTV",
-                    "sohu",
-                    "bilibili",
-                    "哔哩哔哩",
-                    "哔哩"
-                ]
-            }
-        },
-        {
-            "name": "souav",
-            "type": 1,
-            "url": "https://jiexi.souavzyw.top/m3u8/?url="
-        }
+    "header": {
+     "User-Agent": "okhttp/4.9.1"
+    }
+   }
+  },
+  {
+   "name": "1080解析",
+   "type": 1,
+   "url": "https://jf.lemiaoyun.cn/api/?key=86950663b3198d25885fdf61501a3366&url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "sohu",
+     "搜狐",
+     "letv",
+     "乐视",
+     "mgtv",
+     "芒果",
+     "tnmb",
+     "seven",
+     "bilibili",
+     "1905"
     ],
-    "flags": [
-        "youku",
-        "qq",
-        "iqiyi",
-        "qiyi",
-        "letv",
-        "sohu",
-        "tudou",
-        "pptv",
-        "mgtv",
-        "wasu",
-        "bilibili",
-        "renren",
-        "xigua"
+    "header": {
+     "User-Agent": "okhttp/4.9.1"
+    }
+   }
+  },
+  {
+   "name": "牛牛",
+   "type": 1,
+   "url": "https://jiexi.niuniuzy.org/m3u8/?url="
+  },
+  {
+   "name": "解析2",
+   "type": 1,
+   "url": "http://119.91.123.253:2345/Api/yun.php?url="
+  },
+  {
+   "name": "赛文",
+   "type": 1,
+   "url": "http://xiutan.shiyifacai.com/json/qingfeng.php?url=",
+   "ext": {
+    "flag": [
+     "seven"
     ],
-    "ads": [
-        "mimg.0c1q0l.cn",
-        "www.googletagmanager.com",
-        "www.google-analytics.com",
-        "hm.baidu.com"
+    "header": {
+     "User-Agent": "Lavf/58.12.100"
+    }
+   }
+  },
+  {
+   "name": "西瓜1",
+   "type": 0,
+   "url": "https://t1.qlplayer.cyou/player/analysis.php?v="
+  },
+  {
+   "name": "西瓜2",
+   "type": 0,
+   "url": "https://t1.qlplayer.cyou/player/?url="
+  },
+  {
+   "name": "初恋1",
+   "type": 0,
+   "url": "https://ys.zf520.cn/addons/dp/player/index.php?key=0&url="
+  },
+  {
+   "name": "初恋2",
+   "type": 0,
+   "url": "https://ys.zf520.cn/addons/dp/player/dp.php?key=0&from=&id=&api=&url="
+  },
+  {
+   "name": "嗅探1",
+   "type": 0,
+   "url": "https://jx.jsonplayer.com/player/?url="
+  },
+  {
+   "name": "嗅探2",
+   "type": 0,
+   "url": "https://jx.777jiexi.com/player/?url="
+  },
+  {
+   "name": "观音解析",
+   "type": 1,
+   "url": "http://61.147.93.21:8090/index.php?url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "企鹅",
+     "IQiYi",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "YouKu",
+     "优酷",
+     "sohu",
+     "SoHu",
+     "搜狐",
+     "letv",
+     "LeShi",
+     "乐视",
+     "imgo",
+     "mgtv",
+     "MangGuo",
+     "芒果",
+     "SLYS4k",
+     "BYGA",
+     "luanzi",
+     "AliS",
+     "dxzy",
+     "bilibili",
+     "QEYSS",
+     "xigua",
+     "西瓜视频",
+     "腾讯视频",
+     "奇艺视频",
+     "优酷视频",
+     "芒果视频",
+     "乐视视频"
     ]
+   }
+  },
+  {
+   "name": "茶杯解析",
+   "type": 1,
+   "url": "http://110.42.2.247:880/analysis/json/?uid=2449&my=acfgikquvzFGJRW459&url=",
+   "ext": {
+    "flag": [
+     "qq",
+     "腾讯",
+     "企鹅",
+     "IQiYi",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "YouKu",
+     "优酷",
+     "sohu",
+     "SoHu",
+     "搜狐",
+     "letv",
+     "LeShi",
+     "乐视",
+     "imgo",
+     "mgtv",
+     "MangGuo",
+     "芒果",
+     "SLYS4k",
+     "BYGA",
+     "luanzi",
+     "AliS",
+     "dxzy",
+     "bilibili",
+     "QEYSS",
+     "xigua",
+     "西瓜视频",
+     "腾讯视频",
+     "奇艺视频",
+     "优酷视频",
+     "芒果视频",
+     "乐视视频"
+    ]
+   }
+  },
+  {
+   "name": "盖碗解析",
+   "type": 1,
+   "url": "http://119.91.123.253:1234/Api/cs.php?url=2449&my=acfgikquvzFGJRW459&url=",
+   "ext": {
+    "flag": [
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "mgtv",
+     "芒果",
+     "letv",
+     "乐视",
+     "pptv",
+     "PPTV",
+     "sohu",
+     "xigua",
+     "bilibili",
+     "哔哩哔哩",
+     "哔哩"
+    ],
+    "header": {
+     "User-Agent": "okhttp/4.1.0"
+    }
+   }
+  },
+  {
+   "name": "白茶嗅探",
+   "url": "https://jx.bozrc.com:4433/player/?url=",
+   "showType": 1
+  },
+  {
+   "name": "青柑嗅探",
+   "type": 0,
+   "url": "http://www.miaoys.cc/vip/?url="
+  },
+  {
+   "name": "岩茶嗅探",
+   "type": 0,
+   "url": "https://jx.ppjbk.cn/?url=",
+   "ext": {
+    "header": {
+     "User-Agent": "Mozilla/5.0"
+    }
+   }
+  },
+  {
+   "name": "红茶嗅探",
+   "type": 0,
+   "url": "https://jx.4kdv.com/?url=",
+   "ext": {
+    "header": {
+     "User-Agent": "okhttp/4.1.0"
+    },
+    "flag": [
+     "qq",
+     "腾讯",
+     "qiyi",
+     "爱奇艺",
+     "奇艺",
+     "youku",
+     "优酷",
+     "mgtv",
+     "芒果",
+     "letv",
+     "leshi",
+     "LS",
+     "乐视",
+     "pptv",
+     "PPTV",
+     "sohu",
+     "bilibili",
+     "哔哩哔哩",
+     "哔哩"
+    ]
+   }
+  },
+  {
+   "name": "souav",
+   "type": 1,
+   "url": "https://jiexi.souavzyw.top/m3u8/?url="
+  }
+ ],
+ "flags": [
+  "youku",
+  "qq",
+  "iqiyi",
+  "qiyi",
+  "letv",
+  "sohu",
+  "tudou",
+  "pptv",
+  "mgtv",
+  "wasu",
+  "bilibili",
+  "renren",
+  "xigua"
+ ],
+ "ads": [
+  "mimg.0c1q0l.cn",
+  "www.googletagmanager.com",
+  "www.google-analytics.com",
+  "hm.baidu.com"
+ ]
 }
